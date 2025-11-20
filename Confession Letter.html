@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open mo nga to</title>
+  <style>
+  body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fce4ec; /* Light Pink Background */
+  color: #e91e63; /* Pink Text Color */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  text-align: center;
+  }
+  .container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  width: 80%;
+  max-width: 600px;
+  }
+  h1 {
+  color: #d81b60; /* Darker Pink */
+  margin-bottom: 20px;
+  font-size: 2.5em;
+  }
+  p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  }
+  .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  }
+  .button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .yes-button {
+  background-color: #4caf50; /* Green */
+  color: white;
+  }
+  .no-button {
+  background-color: #f44336; /* Red */
+  color: white;
+  }
+  .button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  }
+  .hidden {
+  display: none;
+  }
+  #response {
+  margin-top: 20px;
+  font-size: 1.5em;
+  color: #2196f3; /* Blue */
+  }
+  </style>
+ </head>
+ <body>
+  <div class="container">
+  <h1>I have something to tell you...</h1>
+  <p>Hi Estella!!!</p>
+  <p>I've been wanting to tell you this for a while, and I hope this doesn't make things weird, but I have a crush on you.
+  Spending time with you always makes my day better, and I really enjoy our conversations.</p>
+  <p> If you ask me what's the reason I like you... </p>
+
+
+
+<right>Here are 15 reasons</right> 
+<right>I like you because of your...</right>
+<p><right>Imperfections, Worst, Flaws, Vibes, Attitude, Personality, Smart, Funny, Cute, Gentle, Carrying, Sweet, Strong Independent, Mapagmahal, May takot sa Diyos</right></p>
+
+<p>at higit sa lahat.... Your smile. 😣</p>
+  <p>So, I was wondering... is it a?</p>
+  <div class="buttons">
+  <button class="button yes-button" onclick="showResponse('Yes!')">Yes</button>
+  <button class="button no-button" onclick="showResponse('No, but I appreciate you telling me.')">No</button>
+  </div>
+  <div id="response" class="hidden"></div>
+  </div>
+  <script>
+  function showResponse(message) {
+  document.getElementById('response').innerText = message;
+  document.getElementById('response').classList.remove('hidden');
+  }
+  </script>
+ </body>
+ </html>
